@@ -1,0 +1,21 @@
+{
+  "key": "71264baf92d026a4759f8bc0ded8d5a4",
+  "rounds": {
+    "0": {
+      "scope": "direction",
+      "mode": "experience",
+      "poolRevision": "c3b204a1eed6",
+      "handId": "b27a939027fd20572244db198d8a4fb9",
+      "dealt": [
+        "dream-surreal-impossible-worlds-sleeping-city-fold",
+        "craft-making-lowicz-layered-papercut",
+        "vernacular-ephemera-cassette-j-card",
+        "digital-design-canon-grid-horizon-sunset",
+        "broadcast-programming-teletext-service",
+        "webgl-shader-portal"
+      ],
+      "pingId": "7e65e6b269cac46976fb9176f95540db",
+      "recorded": "picker"
+    }
+  }
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121b2b">
+  <meta name="description" content="Portfolio of K. Syed Mahatheer Mohammed, a fresher focused on Java full-stack development.">
+  <title>K. Syed Mahatheer Mohammed | Java Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#profile" aria-label="K. Syed Mahatheer Mohammed, home">
+        <span class="wordmark-mark" aria-hidden="true">KS</span>
+        <span class="wordmark-name">K. Syed Mahatheer Mohammed</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <nav class="route-nav" id="primary-nav" aria-label="Portfolio sections" data-nav>
+        <a class="route-link" href="#profile" aria-current="location">
+          <span class="route-node" aria-hidden="true"></span><span>Profile</span>
+        </a>
+        <a class="route-link" href="#toolkit">
+          <span class="route-node" aria-hidden="true"></span><span>Toolkit</span>
+        </a>
+        <a class="route-link" href="#builds">
+          <span class="route-node" aria-hidden="true"></span><span>Build plans</span>
+        </a>
+        <a class="route-link" href="#contact">
+          <span class="route-node" aria-hidden="true"></span><span>Contact</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero route-stop" id="profile" data-route-stop>
+      <div class="hero-inner">
+        <div class="hero-topline">
+          <span class="availability"><span class="availability-dot" aria-hidden="true"></span>Fresher <span class="topline-divider" aria-hidden="true">/</span> Open to opportunities</span>
+          <span class="hero-location">JAVA FULL STACK DEVELOPER</span>
+        </div>
+
+        <div class="hero-copy">
+          <h1>K. Syed Mahatheer <span>Mohammed</span></h1>
+          <p class="hero-lead">I am starting my career in full-stack development, focused on Java, Spring Boot, and React.</p>
+          <p class="hero-note">I am building the foundations for useful, reliable applications - and turning that learning into practical projects.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:k.syed0787@gmail.com">
+              Get in touch
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" /></svg>
+            </a>
+            <a class="text-link" href="#builds">See my build plans <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-baseline" aria-label="Current focus">
+          <span>Backend</span><span class="baseline-line" aria-hidden="true"></span>
+          <span>Data</span><span class="baseline-line baseline-line-short" aria-hidden="true"></span>
+          <span>Frontend</span>
+          <span class="hero-baseline-note">Learning by building end to end</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="route-content">
+      <section class="content-section toolkit-section route-stop" id="toolkit" data-route-stop>
+        <div class="section-shell">
+          <div class="section-heading">
+            <h2>The stack I am building with.</h2>
+            <p class="section-intro">These are the technologies guiding my learning and upcoming builds. I will keep this list honest as my experience grows.</p>
+          </div>
+
+          <div class="toolkit-list">
+            <div class="toolkit-row">
+              <h3>Backend</h3>
+              <p>Java 21 <span>·</span> Spring Boot <span>·</span> REST APIs <span>·</span> Maven</p>
+            </div>
+            <div class="toolkit-row">
+              <h3>Data</h3>
+              <p>SQL <span>·</span> PostgreSQL <span>·</span> Spring Data JPA <span>·</span> Hibernate</p>
+            </div>
+            <div class="toolkit-row">
+              <h3>Frontend</h3>
+              <p>React <span>·</span> JavaScript <span>·</span> HTML5 <span>·</span> CSS</p>
+            </div>
+            <div class="toolkit-row">
+              <h3>Ways of working</h3>
+              <p>Git <span>·</span> API testing <span>·</span> responsive interfaces <span>·</span> readable code</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section builds-section route-stop" id="builds" data-route-stop>
+        <div class="section-shell">
+          <div class="section-heading builds-heading">
+            <div>
+              <h2>Build plans with a purpose.</h2>
+            </div>
+            <p class="section-intro">I have not built these yet. Each plan is a chance to practice a real full-stack workflow and publish the finished code and demo when it is ready.</p>
+          </div>
+
+          <div class="build-list">
+            <article class="build-stop">
+              <div class="build-stop-index"><span class="station-symbol" aria-hidden="true"></span><span>Build plan</span></div>
+              <div class="build-stop-content">
+                <div class="build-title-row">
+                  <h3>Inventory &amp; Order Manager</h3>
+                  <span class="planned-tag">Planned</span>
+                </div>
+                <p class="build-summary">A small business inventory app that connects product records to a stock-aware order workflow.</p>
+                <div class="build-details">
+                  <p><strong>To explore</strong> Product CRUD, input validation, search and pagination, and safe stock updates.</p>
+                  <p><strong>Proposed stack</strong> Java 21, Spring Boot, PostgreSQL, React.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="build-stop">
+              <div class="build-stop-index"><span class="station-symbol station-symbol-coral" aria-hidden="true"></span><span>Build plan</span></div>
+              <div class="build-stop-content">
+                <div class="build-title-row">
+                  <h3>Support Ticket Workflow</h3>
+                  <span class="planned-tag">Planned</span>
+                </div>
+                <p class="build-summary">A help-desk workflow for moving requests through clear statuses, with useful search and a simple agent view.</p>
+                <div class="build-details">
+                  <p><strong>To explore</strong> REST resource design, status transitions, validation, filtering, and automated tests.</p>
+                  <p><strong>Proposed stack</strong> Spring Boot, Spring Data JPA, SQL, React.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="build-stop">
+              <div class="build-stop-index"><span class="station-symbol station-symbol-outline" aria-hidden="true"></span><span>Build plan</span></div>
+              <div class="build-stop-content">
+                <div class="build-title-row">
+                  <h3>Job Application Tracker</h3>
+                  <span class="planned-tag">Planned</span>
+                </div>
+                <p class="build-summary">A personal tracker for organizing applications, interview stages, follow-ups, and notes in one place.</p>
+                <div class="build-details">
+                  <p><strong>To explore</strong> Relational data modeling, filtering, summary queries, and a responsive React interface.</p>
+                  <p><strong>Proposed stack</strong> Java, Spring Boot, PostgreSQL, React.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section route-stop" id="contact" data-route-stop>
+        <div class="contact-inner">
+          <div class="contact-route-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="contact-copy">
+            <h2>Last stop, next opportunity.</h2>
+            <p>I am looking for an entry-level Java Full Stack Developer role where I can learn from a team and contribute with care.</p>
+          </div>
+          <a class="button button-light" href="mailto:k.syed0787@gmail.com">
+            k.syed0787@gmail.com
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" /></svg>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>K. Syed Mahatheer Mohammed</span>
+    <span>Java Full Stack Developer <span class="footer-divider" aria-hidden="true">/</span> <span data-year>2026</span></span>
+  </footer>
+</body>
+</html>
